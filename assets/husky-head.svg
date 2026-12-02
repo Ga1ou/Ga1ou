@@ -27,27 +27,25 @@
       <rect x="548" y="308" width="140" height="13" rx="6" fill="#FFFFFF" stroke="#1F3B3A" stroke-width="4"/>
     </g>
     <!-- husky head -->
-    <g stroke-linejoin="round" stroke-linecap="round">
-      <path d="M704 344 L696 262 L708 196 L724 132 L738 48 L776 110 L800 54 L826 124 L866 150 L904 174 L946 188 L954 206 L940 222 L910 234 L890 266 L852 286 L842 312 L856 344 Z" fill="#1F3B3A" opacity="0.16" transform="translate(10 12)"/>
-      <path d="M704 344 L696 262 L708 196 L724 132 L738 48 L776 110 L800 54 L826 124 L866 150 L904 174 L946 188 L954 206 L940 222 L910 234 L890 266 L852 286 L842 312 L856 344 Z" fill="#17191C" stroke="#D7261E" stroke-width="16"/>
-      <path d="M704 344 L696 262 L708 196 L724 132 L738 48 L776 110 L800 54 L826 124 L866 150 L904 174 L946 188 L954 206 L940 222 L910 234 L890 266 L852 286 L842 312 L856 344 Z" fill="#17191C"/>
+    <g transform="translate(668 22)" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M38 330 C 26 280, 28 236, 42 194 C 50 156, 58 116, 62 84 L 64 14 C 82 40, 98 62, 110 82 L 120 74 L 146 6 C 158 38, 168 68, 178 94 C 202 102, 224 114, 242 130 C 258 138, 278 146, 294 156 C 304 164, 304 178, 294 186 C 284 194, 270 198, 258 200 C 252 214, 242 228, 228 238 C 212 248, 198 254, 186 258 C 186 282, 192 306, 204 330 Z" fill="#1F3B3A" opacity="0.16" transform="translate(10 12)"/>
+      <path d="M38 330 C 26 280, 28 236, 42 194 C 50 156, 58 116, 62 84 L 64 14 C 82 40, 98 62, 110 82 L 120 74 L 146 6 C 158 38, 168 68, 178 94 C 202 102, 224 114, 242 130 C 258 138, 278 146, 294 156 C 304 164, 304 178, 294 186 C 284 194, 270 198, 258 200 C 252 214, 242 228, 228 238 C 212 248, 198 254, 186 258 C 186 282, 192 306, 204 330 Z" fill="#15171A" stroke="#D7261E" stroke-width="18"/>
+      <path d="M38 330 C 26 280, 28 236, 42 194 C 50 156, 58 116, 62 84 L 64 14 C 82 40, 98 62, 110 82 L 120 74 L 146 6 C 158 38, 168 68, 178 94 C 202 102, 224 114, 242 130 C 258 138, 278 146, 294 156 C 304 164, 304 178, 294 186 C 284 194, 270 198, 258 200 C 252 214, 242 228, 228 238 C 212 248, 198 254, 186 258 C 186 282, 192 306, 204 330 Z" fill="#15171A"/>
       <!-- inside of the ears -->
-      <path d="M740 84 L762 124 L736 138 Z" fill="#FFFFFF"/>
-      <path d="M800 84 L814 126 L786 126 Z" fill="#FFFFFF"/>
-      <!-- the white mask: brow, cheek and muzzle -->
-      <path d="M808 144 L850 156 L900 180 L940 197 L930 214 L904 223 L884 254 L846 272 L824 262 L806 276 L800 250 L776 250 L786 226 L762 214 L782 198 L766 180 L790 172 Z" fill="#FFFFFF"/>
-      <!-- a dark streak from the eye down the cheek -->
-      <path d="M828 192 L846 214 L838 244" fill="none" stroke="#17191C" stroke-width="6"/>
-      <!-- eye -->
-      <path d="M818 170 L856 176 L846 190 L824 188 Z" fill="#17191C"/>
-      <circle cx="838" cy="181" r="4.5" fill="#FFFFFF"/>
-      <path d="M812 160 L862 166" stroke="#17191C" stroke-width="7"/>
+      <path d="M72 44 C 82 58, 92 72, 100 86 L 74 100 Z" fill="#FFFFFF"/>
+      <path d="M146 36 C 154 56, 160 76, 166 94 L 130 92 Z" fill="#FFFFFF"/>
+      <!-- the white mask with fur spikes on the cheek -->
+      <path d="M178 116 C 204 120, 226 130, 244 142 C 260 150, 274 156, 284 162 L 288 180 C 276 188, 264 192, 252 194 C 246 208, 236 222, 222 232 C 208 240, 196 246, 182 250 L 158 268 L 164 244 L 130 252 L 146 228 L 112 226 L 136 208 L 112 192 C 132 170, 152 138, 178 116 Z" fill="#FFFFFF"/>
+      <!-- brow, eye and the streak under it -->
+      <path d="M170 128 L 240 144 L 232 156 L 184 150 Z" fill="#15171A"/>
+      <path d="M194 152 C 206 149, 220 152, 230 159 C 218 166, 204 165, 194 152 Z" fill="#15171A"/>
+      <circle cx="214" cy="157" r="3.2" fill="#FFFFFF"/>
+      <path d="M204 166 C 210 180, 208 194, 198 208" fill="none" stroke="#15171A" stroke-width="5"/>
       <!-- nose and mouth -->
-      <path d="M930 190 L953 198 L949 213 L933 209 Z" fill="#17191C"/>
-      <path d="M930 216 L898 228 L884 246" fill="none" stroke="#17191C" stroke-width="5"/>
-      <!-- the ruff on the neck -->
-      <path d="M736 250 L770 264 L758 284 L792 290 L780 310 L814 314 L806 344 L726 344 L740 304 L718 294 Z" fill="#FFFFFF"/>
-      <path d="M852 286 L868 300 L846 306 Z" fill="#FFFFFF"/>
+      <path d="M276 156 C 292 156, 302 166, 296 180 C 286 186, 276 182, 272 170 Z" fill="#15171A"/>
+      <path d="M254 194 C 246 204, 236 212, 224 216" fill="none" stroke="#15171A" stroke-width="4"/>
+      <!-- fur on the chest -->
+      <path d="M92 330 L 108 292 L 86 290 L 110 262 L 132 282 L 128 256 L 160 274 L 170 306 L 180 330 Z" fill="#FFFFFF"/>
     </g>
     <text x="64" y="104" class="sans" font-size="15" font-weight="700" letter-spacing="3" fill="#E86A4F">PYTHON · DATA · AUTOMATION</text>
     <text x="62" y="166" class="serif" font-size="50" font-weight="700" fill="#1F3B3A">Shaun Sun</text>
