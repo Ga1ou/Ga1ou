@@ -1,4 +1,4 @@
-![Shaun Sun](assets/husky-banner.svg)
+![Shaun Sun](assets/husky-profile.svg)
 
 嗨，我是 Shaun，來自台灣，喜歡臭豆腐。<br>
 Hi, I'm Shaun from Taiwan. I build small tools in Python that take repetitive work off people's hands.
