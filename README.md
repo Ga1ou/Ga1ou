@@ -3,6 +3,69 @@
 嗨，我是 Shaun，來自台灣，喜歡臭豆腐。<br>
 Hi, I'm Shaun from Taiwan. I build small tools in Python that take repetitive work off people's hands.
 
+## 進度 · Dashboard
+
+![專案儀表板](assets/dashboard.svg)
+
+<details>
+<summary><b>待辦事項 · To-do</b>（點開看每個專案的清單）</summary>
+<br>
+
+<!-- todo:start -->
+| 專案 | 完成 | 進度 |
+| --- | :-: | :-: |
+| [get_train_ticket](https://github.com/Ga1ou/get_train_ticket) | 6 / 8 | 75% |
+| [hsr_ticket](https://github.com/Ga1ou/hsr_ticket) | 5 / 7 | 71% |
+| [slaude_pic](https://github.com/Ga1ou/slaude_pic) | 2 / 3 | 67% |
+| [帳號與安全](https://github.com/Ga1ou) | 3 / 4 | 75% |
+| [selenium_sports](https://github.com/Ga1ou/selenium_sports) | 3 / 6 | 50% |
+
+**get_train_ticket**
+
+- [x] 自動填好台鐵的查詢與訂票表單
+- [x] 用視窗選車站、星期、時間
+- [x] 在視窗裡填身分證字號
+- [x] 推 tag 自動打包並發布 exe
+- [x] 自動測試
+- [x] wiki 使用說明
+- [ ] 用新視窗實際訂一次票，確認沒問題
+- [ ] 車種選單加上莒光、普悠瑪等
+
+**hsr_ticket**
+
+- [x] 用視窗選班次、填訂票人
+- [x] 訂票小抄，一鍵複製資料
+- [x] 推 tag 自動打包並發布 exe
+- [x] 自動測試
+- [x] 實際照小抄走過一次
+- [ ] 支援來回票和其他票種
+- [ ] 和 hsr_scheduler 二選一，只留一份
+
+**slaude_pic**
+
+- [x] 14 張不同畫風的插圖
+- [x] 展示用的說明頁
+- [ ] 挑出最喜歡的幾種畫風
+
+**帳號與安全**
+
+- [x] GitHub 開啟兩步驟驗證
+- [x] 公開的訂票工具都開啟安全掃描與分支保護
+- [x] 清掉舊紀錄裡的手機號碼
+- [ ] 替其餘公開 repo 也開啟安全掃描
+
+**selenium_sports**
+
+- [x] 時間到了自動開好羽球場預約頁
+- [x] 排程腳本，可以指定星期幾和時間
+- [x] 自動測試
+- [ ] 在家裡的電腦安裝排程
+- [ ] 確認場地實際幾點開放預約
+- [ ] 把 repo 的英文描述換成中文
+<!-- todo:end -->
+
+</details>
+
 ## 我做的東西 · Projects
 
 | 專案 | 做什麼 | 技術 |
