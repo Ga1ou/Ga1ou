@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-labelledby="t d">
+  <title id="t">Shaun Sun</title>
+  <desc id="d">Banner in quiet northern colours: the face of a grey-blue husky between fir trees on a snowy hill, with snow falling and a small pennant that says Huskies.</desc>
+  <defs>
+    <clipPath id="card"><rect x="0" y="0" width="1000" height="360" rx="28"/></clipPath>
+    <style>
+      .serif { font-family: Georgia, 'Noto Serif TC', 'Noto Serif CJK TC', 'Songti TC', 'PMingLiU', serif; }
+      .sans  { font-family: 'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'Noto Sans CJK TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif; }
+    </style>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1000" height="360" fill="#DCE4E6"/>
+    <circle cx="790" cy="150" r="170" fill="#E9EEEE"/>
+    <circle cx="486" cy="60" r="4.0" fill="#FFFFFF"/><circle cx="540" cy="130" r="3.0" fill="#FFFFFF"/><circle cx="610" cy="44" r="3.5" fill="#FFFFFF"/><circle cx="668" cy="104" r="3.0" fill="#FFFFFF"/><circle cx="930" cy="54" r="4.0" fill="#FFFFFF"/><circle cx="968" cy="150" r="3.0" fill="#FFFFFF"/><circle cx="900" cy="210" r="3.0" fill="#FFFFFF"/><circle cx="520" cy="220" r="3.0" fill="#FFFFFF"/><circle cx="474" cy="150" r="2.5" fill="#FFFFFF"/><circle cx="980" cy="250" r="3.5" fill="#FFFFFF"/><circle cx="640" cy="190" r="2.5" fill="#FFFFFF"/><circle cx="430" cy="40" r="3.0" fill="#FFFFFF"/><circle cx="390" cy="110" r="2.5" fill="#FFFFFF"/><circle cx="880" cy="110" r="2.5" fill="#FFFFFF"/><circle cx="700" cy="30" r="3.0" fill="#FFFFFF"/><circle cx="30" cy="40" r="3.0" fill="#FFFFFF"/><circle cx="120" cy="300" r="2.5" fill="#FFFFFF"/><circle cx="300" cy="30" r="2.5" fill="#FFFFFF"/>
+    <!-- far hill, firs, near hill -->
+    <path d="M380 300 Q620 232 1000 286 V360 H380 Z" fill="#E7E9E4"/>
+    <rect x="467" y="296" width="6" height="18" fill="#7A5C48"/><path d="M443 300 l54 0 l-27 -62 z M448 265 l43 0 l-22 -50 z M455 233 l30 0 l-15 -37 z" fill="#4C6A5F"/><rect x="526" y="306" width="9" height="24" fill="#7A5C48"/><path d="M493 310 l75 0 l-37 -86 z M500 262 l59 0 l-30 -68 z M509 218 l42 0 l-21 -51 z" fill="#5F7F73"/><rect x="943" y="292" width="9" height="25" fill="#7A5C48"/><path d="M909 296 l78 0 l-39 -90 z M917 245 l62 0 l-31 -71 z M926 199 l44 0 l-22 -53 z" fill="#5F7F73"/><rect x="891" y="300" width="6" height="16" fill="#7A5C48"/><path d="M868 304 l51 0 l-26 -58 z M874 271 l40 0 l-20 -46 z M880 241 l28 0 l-14 -34 z" fill="#4C6A5F"/>
+    <path d="M0 330 Q250 292 520 318 T1000 304 V360 H0 Z" fill="#F4F1EA"/>
+    <!-- pennant in the snow -->
+    <g transform="rotate(5 590 250)">
+      <rect x="587" y="150" width="6" height="170" rx="3" fill="#2E3B45"/>
+      <path d="M587 156 L500 180 L587 204 Z" fill="#C4705C"/>
+      <text x="580" y="186" text-anchor="end" class="sans" font-size="13" font-weight="700" letter-spacing="1" fill="#FFFFFF">HUSKIES</text>
+    </g>
+    <!-- husky -->
+    <g transform="translate(676 40) scale(0.96)"><path d="M148 56 L 176 66 L 206 10 L 232 98 C 254 132, 260 172, 246 206 L 266 228 L 234 232 L 246 264 L 206 254 C 190 278, 170 292, 148 296" fill="#4A5D6B"/><g transform="translate(300 0) scale(-1 1)"><path d="M148 56 L 176 66 L 206 10 L 232 98 C 254 132, 260 172, 246 206 L 266 228 L 234 232 L 246 264 L 206 254 C 190 278, 170 292, 148 296" fill="#4A5D6B"/></g><path d="M205 38 L 222 92 L 190 84 Z" fill="#D98C7A"/><g transform="translate(300 0) scale(-1 1)"><path d="M205 38 L 222 92 L 190 84 Z" fill="#D98C7A"/></g><path d="M148 104 L 161 128 C 178 113, 206 116, 222 140 C 238 166, 238 196, 226 214 L 242 230 L 216 230 L 224 252 L 196 244 C 184 264, 168 278, 148 282" fill="#F4F1EA"/><g transform="translate(300 0) scale(-1 1)"><path d="M148 104 L 161 128 C 178 113, 206 116, 222 140 C 238 166, 238 196, 226 214 L 242 230 L 216 230 L 224 252 L 196 244 C 184 264, 168 278, 148 282" fill="#F4F1EA"/></g><path d="M158 134 L 222 122 L 213 140 L 172 153 Z" fill="#2E3B45"/><g transform="translate(300 0) scale(-1 1)"><path d="M158 134 L 222 122 L 213 140 L 172 153 Z" fill="#2E3B45"/></g><path d="M172 153 L 213 140 L 207 161 C 195 169, 180 165, 172 153 Z" fill="#2E3B45"/><g transform="translate(300 0) scale(-1 1)"><path d="M172 153 L 213 140 L 207 161 C 195 169, 180 165, 172 153 Z" fill="#2E3B45"/></g><path d="M185 156 a7 7 0 1 0 14 0 a7 7 0 1 0 -14 0" fill="#8FB8C9"/><g transform="translate(300 0) scale(-1 1)"><path d="M185 156 a7 7 0 1 0 14 0 a7 7 0 1 0 -14 0" fill="#8FB8C9"/></g><path d="M189.4 156 a2.6 2.6 0 1 0 5.2 0 a2.6 2.6 0 1 0 -5.2 0" fill="#2E3B45"/><g transform="translate(300 0) scale(-1 1)"><path d="M189.4 156 a2.6 2.6 0 1 0 5.2 0 a2.6 2.6 0 1 0 -5.2 0" fill="#2E3B45"/></g><path d="M132 204 Q150 194 168 204 L 153 226 Q150 229 147 226 Z" fill="#2E3B45"/><path d="M150 228 V238 M150 238 Q138 252 122 244 M150 238 Q162 252 178 244" fill="none" stroke="#2E3B45" stroke-width="4.5" stroke-linecap="round"/></g>
+    <path d="M610 336 Q790 300 990 330 V360 H610 Z" fill="#F4F1EA"/>
+    <text x="64" y="104" class="sans" font-size="15" font-weight="700" letter-spacing="3" fill="#C4705C">PYTHON · DATA · AUTOMATION</text>
+    <text x="62" y="166" class="serif" font-size="50" font-weight="700" fill="#2E3B45">Shaun Sun</text>
+    <text x="64" y="206" class="sans" font-size="21" fill="#5E6E77">用 Python 把重複的事交給電腦做</text>
+    <g class="sans" font-size="15" font-weight="600"><rect x="64" y="234" width="78" height="34" rx="17" fill="#E8D5CC"/><text x="103" y="256" text-anchor="middle" fill="#2E3B45">Python</text><rect x="154" y="234" width="138" height="34" rx="17" fill="#CFDAD4"/><text x="223" y="256" text-anchor="middle" fill="#2E3B45">Data analysis</text><rect x="304" y="234" width="130" height="34" rx="17" fill="#C9D7DE"/><text x="369" y="256" text-anchor="middle" fill="#2E3B45">Northeastern</text></g>
+  </g>
+</svg>
