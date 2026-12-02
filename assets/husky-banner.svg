@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-labelledby="t d">
+  <title id="t">Shaun Sun</title>
+  <desc id="d">Banner: a friendly grey and white husky wearing a coral collar, sitting beside a laptop and a pennant that says Huskies.</desc>
+  <defs>
+    <clipPath id="card"><rect x="0" y="0" width="1000" height="360" rx="28"/></clipPath>
+    <style>
+      .serif { font-family: Georgia, 'Noto Serif TC', 'Noto Serif CJK TC', 'Songti TC', 'PMingLiU', serif; }
+      .sans  { font-family: 'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'Noto Sans CJK TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif; }
+      .mono  { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    </style>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1000" height="360" fill="#F7F5EF"/>
+    <circle cx="790" cy="170" r="190" fill="#CFE6DC"/><circle cx="560" cy="350" r="120" fill="#F8E6B8"/>
+    <path d="M470 326 L520 322 L566 326" fill="none" stroke="#1F3B3A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><g fill="#F7F5EF" stroke="#1F3B3A" stroke-width="4"><circle cx="470" cy="326" r="7"/><circle cx="520" cy="322" r="7"/><circle cx="566" cy="326" r="7"/></g><circle cx="470" cy="326" r="9" fill="#E86A4F" stroke="#1F3B3A" stroke-width="4"/><circle cx="566" cy="326" r="9" fill="#E86A4F" stroke="#1F3B3A" stroke-width="4"/><path d="M930 334 L964 322 L996 304" fill="none" stroke="#1F3B3A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><g fill="#F7F5EF" stroke="#1F3B3A" stroke-width="4"><circle cx="930" cy="334" r="7"/><circle cx="964" cy="322" r="7"/><circle cx="996" cy="304" r="7"/></g>
+    <!-- pennant -->
+    <g transform="rotate(4 900 200)">
+      <rect x="896" y="78" width="8" height="250" rx="4" fill="#1F3B3A"/>
+      <path d="M904 86 L1010 118 L904 150 Z" fill="#E86A4F" stroke="#1F3B3A" stroke-width="4" stroke-linejoin="round"/>
+      <text x="912" y="124" class="sans" font-size="15" font-weight="700" letter-spacing="1" fill="#FFFFFF">HUSKIES</text>
+    </g>
+    <!-- laptop -->
+    <g transform="rotate(-6 610 280)">
+      <rect x="548" y="214" width="128" height="88" rx="10" fill="#1F3B3A" opacity="0.18" transform="translate(6 8)"/>
+      <rect x="544" y="210" width="128" height="88" rx="10" fill="#1F3B3A" stroke="#1F3B3A" stroke-width="4"/>
+      <text x="608" y="266" text-anchor="middle" class="mono" font-size="34" font-weight="700" fill="#CFE6DC">&lt;/&gt;</text>
+      <rect x="528" y="298" width="160" height="14" rx="7" fill="#FFFFFF" stroke="#1F3B3A" stroke-width="4"/>
+    </g>
+    <!-- husky -->
+    <g stroke="#1F3B3A" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M852 318 C 900 320, 916 262, 878 250" fill="none" stroke-width="26"/>
+      <path d="M852 318 C 900 320, 916 262, 878 250" fill="none" stroke="#93A7B0" stroke-width="18"/>
+      <path d="M880 250 l-6 -4" fill="none" stroke="#FFFFFF" stroke-width="14"/>
+      <ellipse cx="776" cy="318" rx="88" ry="82" fill="#93A7B0"/>
+      <ellipse cx="776" cy="330" rx="48" ry="62" fill="#FFFFFF" stroke="none"/>
+      <path d="M712 124 L720 46 L768 104 Z" fill="#93A7B0"/><path d="M840 124 L832 46 L784 104 Z" fill="#93A7B0"/>
+      <path d="M724 108 L728 70 L752 98 Z" fill="#FFB3C1" stroke="none"/><path d="M828 108 L824 70 L800 98 Z" fill="#FFB3C1" stroke="none"/>
+      <circle cx="776" cy="170" r="80" fill="#93A7B0"/>
+      <path d="M776 140 C 748 112, 704 144, 716 196 C 726 238, 762 250, 776 250 C 790 250, 826 238, 836 196 C 848 144, 804 112, 776 140 Z" fill="#FFFFFF" stroke="none"/>
+      <ellipse cx="746" cy="128" rx="10" ry="7" fill="#FFFFFF" stroke="none"/><ellipse cx="806" cy="128" rx="10" ry="7" fill="#FFFFFF" stroke="none"/>
+      <circle cx="746" cy="166" r="11" fill="#4E8FA8" stroke-width="3"/><circle cx="806" cy="166" r="11" fill="#4E8FA8" stroke-width="3"/>
+      <circle cx="746" cy="166" r="4.5" fill="#1F3B3A" stroke="none"/><circle cx="806" cy="166" r="4.5" fill="#1F3B3A" stroke="none"/>
+      <circle cx="749" cy="162" r="2.4" fill="#FFFFFF" stroke="none"/><circle cx="809" cy="162" r="2.4" fill="#FFFFFF" stroke="none"/>
+      <path d="M764 192 h24 l-12 13 z" fill="#1F3B3A"/>
+      <path d="M776 205 v8 M776 213 q-13 13 -26 2 M776 213 q13 13 26 2" fill="none" stroke-width="3.5"/>
+      <path d="M766 222 q10 26 20 0 z" fill="#FFB3C1" stroke-width="3"/>
+      <ellipse cx="722" cy="198" rx="12" ry="7" fill="#FFB3C1" stroke="none" opacity="0.8"/><ellipse cx="830" cy="198" rx="12" ry="7" fill="#FFB3C1" stroke="none" opacity="0.8"/>
+      <path d="M716 238 Q776 276 836 238 L832 256 Q776 292 720 256 Z" fill="#E86A4F"/>
+      <circle cx="776" cy="278" r="10" fill="#E9B44C"/>
+      <ellipse cx="740" cy="352" rx="24" ry="14" fill="#FFFFFF"/><ellipse cx="812" cy="352" rx="24" ry="14" fill="#FFFFFF"/>
+    </g>
+    <text x="64" y="104" class="sans" font-size="15" font-weight="700" letter-spacing="3" fill="#E86A4F">PYTHON · DATA · AUTOMATION</text>
+    <text x="62" y="166" class="serif" font-size="50" font-weight="700" fill="#1F3B3A">Shaun Sun</text>
+    <text x="64" y="206" class="sans" font-size="21" fill="#5E7472">用 Python 把重複的事交給電腦做</text>
+    <g class="sans" font-size="15" font-weight="600"><rect x="64" y="234" width="78" height="34" rx="17" fill="#F6DCD2"/><text x="103" y="256" text-anchor="middle" fill="#1F3B3A">Python</text><rect x="154" y="234" width="138" height="34" rx="17" fill="#CFE6DC"/><text x="223" y="256" text-anchor="middle" fill="#1F3B3A">Data analysis</text><rect x="304" y="234" width="130" height="34" rx="17" fill="#D6E8EE"/><text x="369" y="256" text-anchor="middle" fill="#1F3B3A">Northeastern</text></g>
+  </g>
+</svg>
