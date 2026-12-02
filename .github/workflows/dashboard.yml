@@ -1,0 +1,44 @@
+name: Update dashboard
+
+# Redraws assets/dashboard.svg every Monday so the repository count, the languages
+# and the date on the profile page stay current. It also runs when the to-do data changes.
+on:
+  schedule:
+    - cron: "0 1 * * 1"   # Monday 09:00 in Taipei
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["tools/dashboard.py"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dashboard
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: Draw the dashboard
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          TZ: Asia/Taipei
+        run: python tools/dashboard.py
+      - name: Commit if anything changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets/dashboard.svg assets/dashboard-dark.svg
+          if git diff --cached --quiet; then
+            echo "Nothing changed"
+          else
+            git commit -m "Update the dashboard"
+            git push
+          fi

@@ -1,15 +1,18 @@
-"""Draw assets/dashboard.svg and refresh the to-do list in README.md from the data below.
+"""Draw assets/dashboard.svg and assets/dashboard-dark.svg and refresh the to-do list in README.md from the data below.
 
 To update the profile page: edit PROJECTS (tick or add items), then run
 
     python tools/dashboard.py
 
-and commit the two files it changes.
+and commit the two files it changes. The repository count and the languages are read from
+GitHub when it can be reached; .github/workflows/dashboard.yml runs this every Monday.
 """
 import io
+import json
 import math
 import os
 import re
+import urllib.request
 from datetime import date
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
@@ -55,14 +58,38 @@ PROJECTS = [
         ("把 repo 的英文描述換成中文", False),
     ]),
 ]
-# How the public repositories are built (counted from the repository list).
+# How the public repositories are built. These numbers are only used when GitHub cannot be reached.
+OWNER = "Ga1ou"
+LANGUAGES = ["Python", "Jupyter Notebook", "HTML"]   # each keeps its own colour; anything else is "其他"
 BUILT_WITH = [("Python", 9), ("Jupyter Notebook", 5), ("HTML", 3), ("其他", 3)]
-STATS = [("公開專案", "20", "個 repo"), ("可下載的 exe", "3", "台鐵、高鐵 ×2"), ("自動測試", "97", "台鐵、高鐵、羽球")]
+STATS = [("可下載的 exe", "3", "台鐵、高鐵 ×2"), ("自動測試", "97", "台鐵、高鐵、羽球")]
 
-# ---- Colours. The four series colours pass the palette validator on this surface. --
-SURFACE, TILE, GRID = "#FCFCFB", "#F3F1EC", "#E9E6E0"
-INK, INK2, INK3 = "#1F2A30", "#5B6770", "#8A949B"
-SERIES = ["#3A78B0", "#D2693F", "#2E9E83", "#B8860B"]
+
+def built_with():
+    """Count the public repositories by main language, from GitHub; the numbers above if that fails."""
+    request = urllib.request.Request("https://api.github.com/users/%s/repos?per_page=100&type=owner" % OWNER,
+                                     headers={"Accept": "application/vnd.github+json", "User-Agent": "profile-dashboard"})
+    if os.environ.get("GITHUB_TOKEN"):
+        request.add_header("Authorization", "Bearer " + os.environ["GITHUB_TOKEN"])
+    try:
+        with urllib.request.urlopen(request, timeout=20) as answer:
+            repos = json.load(answer)
+    except Exception as problem:   # offline, rate limit: keep the last known numbers
+        print("GitHub could not be reached (%s); using the numbers in this file" % problem)
+        return BUILT_WITH
+    counts = dict.fromkeys(LANGUAGES + ["其他"], 0)
+    for repo in repos:
+        counts[repo["language"] if repo["language"] in LANGUAGES else "其他"] += 1
+    return list(counts.items())
+
+# ---- Colours: surface, tile, grid, three inks, the four series colours, "not done yet".
+# Each set of series colours passes the palette validator on its own surface.
+THEMES = {
+    "dashboard.svg": ("#FCFCFB", "#F3F1EC", "#E9E6E0", "#1F2A30", "#5B6770", "#8A949B",
+                      ["#3A78B0", "#D2693F", "#2E9E83", "#B8860B"], "#C9C5BD"),
+    "dashboard-dark.svg": ("#161B22", "#1F2630", "#2D3540", "#E6EAEE", "#A9B3BD", "#7D8893",
+                           ["#4A8AC4", "#D2693F", "#2E9E83", "#B8860B"], "#4A5562"),
+}
 SANS = "font-family=\"'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif\""
 SERIF = "font-family=\"Georgia, 'Noto Serif TC', 'Songti TC', 'PMingLiU', serif\""
 
@@ -85,7 +112,10 @@ def ring(cx, cy, radius, width, parts):
     return "".join(out)
 
 
-def build():
+def draw(languages, colours):
+    """The picture as SVG text, in one set of colours."""
+    SURFACE, TILE, GRID, INK, INK2, INK3, SERIES, REST = colours
+    whole = sum(count for _, count in languages)
     done = sum(1 for _, _, items in PROJECTS for _, ok in items if ok)
     total = sum(len(items) for _, _, items in PROJECTS)
     parts = ['<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" role="img" aria-labelledby="t d">',
@@ -97,7 +127,7 @@ def build():
              text(960, 56, "更新 %s" % date.today().strftime("%Y-%m-%d"), 14, INK3, anchor="end")]
 
     # four figures
-    tiles = STATS + [("待辦完成", "%d / %d" % (done, total), "完成 %d%%" % round(100 * done / total))]
+    tiles = [("公開專案", str(whole), "個 repo")] + STATS + [("待辦完成", "%d / %d" % (done, total), "完成 %d%%" % round(100 * done / total))]
     for i, (label, value, note) in enumerate(tiles):
         x = 40 + i * 235
         parts.append('<rect x="%d" y="82" width="215" height="96" rx="14" fill="%s"/>' % (x, TILE))
@@ -121,12 +151,11 @@ def build():
     # ring: what the repositories are built with
     parts.append('<line x1="580" y1="206" x2="580" y2="580" stroke="%s"/>' % GRID)
     parts.append(text(610, 226, "專案用什麼做的", 17, INK, 700))
-    parts.append(text(610, 246, "20 個公開 repo", 13, INK3))
-    whole = sum(count for _, count in BUILT_WITH)
-    parts.append(ring(690, 330, 54, 24, [(count / whole, SERIES[i]) for i, (_, count) in enumerate(BUILT_WITH)]))
+    parts.append(text(610, 246, "%d 個公開 repo" % whole, 13, INK3))
+    parts.append(ring(690, 330, 54, 24, [(count / whole, SERIES[i]) for i, (_, count) in enumerate(languages) if count]))
     parts.append(text(690, 327, str(whole), 26, INK, 700, anchor="middle"))
     parts.append(text(690, 346, "個", 12, INK3, anchor="middle"))
-    for i, (name, count) in enumerate(BUILT_WITH):
+    for i, (name, count) in enumerate(languages):
         y = 290 + i * 28
         parts.append('<rect x="786" y="%d" width="12" height="12" rx="3" fill="%s"/>' % (y - 11, SERIES[i]))
         parts.append(text(806, y, name, 14, INK2))
@@ -137,14 +166,22 @@ def build():
     parts.append(text(610, 460, "全部 %d 項" % total, 13, INK3))
     parts.append(ring(690, 526, 44, 20, [(done / total, SERIES[2]), ((total - done) / total, GRID)]))
     parts.append(text(690, 532, "%d%%" % round(100 * done / total), 20, INK, 700, anchor="middle"))
-    for i, (name, count, colour) in enumerate([("已完成", done, SERIES[2]), ("還沒做", total - done, "#C9C5BD")]):
+    for i, (name, count, colour) in enumerate([("已完成", done, SERIES[2]), ("還沒做", total - done, REST)]):
         y = 516 + i * 28
         parts.append('<rect x="786" y="%d" width="12" height="12" rx="3" fill="%s"/>' % (y - 11, colour))
         parts.append(text(806, y, name, 14, INK2))
         parts.append(text(960, y, "%d 項" % count, 14, INK, 600, anchor="end"))
     parts.append("</svg>")
-    with io.open(os.path.join(ROOT, "assets", "dashboard.svg"), "w", encoding="utf-8", newline="\n") as file:
-        file.write("\n".join(parts) + "\n")
+    return "\n".join(parts) + "\n"
+
+
+def build():
+    languages = built_with()
+    done = sum(1 for _, _, items in PROJECTS for _, ok in items if ok)
+    total = sum(len(items) for _, _, items in PROJECTS)
+    for name, colours in THEMES.items():
+        with io.open(os.path.join(ROOT, "assets", name), "w", encoding="utf-8", newline="\n") as file:
+            file.write(draw(languages, colours))
 
     # the same numbers as text, for the README
     lines = ["| 專案 | 完成 | 進度 |", "| --- | :-: | :-: |"]
@@ -164,7 +201,7 @@ def build():
     if count != 1:
         raise SystemExit("README.md has no <!-- todo:start --> ... <!-- todo:end --> block")
     io.open(path, "w", encoding="utf-8", newline="").write(readme)
-    print("dashboard.svg and the README list are up to date: %d of %d done" % (done, total))
+    print("both pictures and the README list are up to date: %d of %d done" % (done, total))
 
 
 if __name__ == "__main__":

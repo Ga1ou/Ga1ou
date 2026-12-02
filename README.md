@@ -5,7 +5,10 @@ Hi, I'm Shaun from Taiwan. I build small tools in Python that take repetitive wo
 
 ## 進度 · Dashboard
 
-![專案儀表板](assets/dashboard.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dashboard-dark.svg">
+  <img src="assets/dashboard.svg" alt="專案儀表板：各專案完成度、專案用什麼做的、待辦完成比例">
+</picture>
 
 <details>
 <summary><b>待辦事項 · To-do</b>（點開看每個專案的清單）</summary>
