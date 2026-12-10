@@ -27,7 +27,8 @@ PROJECTS = [
         ("自動測試", True),
         ("wiki 使用說明", True),
         ("用新視窗實際訂一次票，確認沒問題", False),
-        ("車種選單加上莒光、普悠瑪等", False),
+        ("車種選單加上莒光、普悠瑪等", True),
+        ("新增的五個車種在台鐵網站實際查一次", False),
     ]),
     ("hsr_ticket", "https://github.com/Ga1ou/hsr_ticket", [
         ("用視窗選班次、填訂票人", True),
@@ -55,14 +56,13 @@ PROJECTS = [
         ("自動測試", True),
         ("在家裡的電腦安裝排程", False),
         ("確認場地實際幾點開放預約", False),
-        ("把 repo 的英文描述換成中文", False),
     ]),
 ]
 # How the public repositories are built. These numbers are only used when GitHub cannot be reached.
 OWNER = "Ga1ou"
 LANGUAGES = ["Python", "Jupyter Notebook", "HTML"]   # each keeps its own colour; anything else is "其他"
 BUILT_WITH = [("Python", 9), ("Jupyter Notebook", 5), ("HTML", 3), ("其他", 3)]
-STATS = [("可下載的 exe", "3", "台鐵、高鐵 ×2"), ("自動測試", "97", "台鐵、高鐵、羽球")]
+STATS = [("可下載的 exe", "3", "台鐵、高鐵 ×2"), ("自動測試", "99", "台鐵、高鐵、羽球")]
 
 
 def built_with():
