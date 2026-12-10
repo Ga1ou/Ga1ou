@@ -14,7 +14,7 @@
 <text x="472" y="164" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="12" font-weight="400" fill="#7D8893" text-anchor="end">台鐵、高鐵 ×2</text>
 <rect x="510" y="82" width="215" height="96" rx="14" fill="#1F2630"/>
 <text x="528" y="110" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="14" font-weight="400" fill="#A9B3BD" text-anchor="start">自動測試</text>
-<text x="528" y="150" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="32" font-weight="700" fill="#E6EAEE" text-anchor="start">99</text>
+<text x="528" y="150" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="32" font-weight="700" fill="#E6EAEE" text-anchor="start">97</text>
 <text x="707" y="164" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="12" font-weight="400" fill="#7D8893" text-anchor="end">台鐵、高鐵、羽球</text>
 <rect x="745" y="82" width="215" height="96" rx="14" fill="#1F2630"/>
 <text x="763" y="110" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="14" font-weight="400" fill="#A9B3BD" text-anchor="start">待辦完成</text>
