@@ -17,11 +17,11 @@ Hi, I'm Shaun from Taiwan. I build small tools in Python that take repetitive wo
 <!-- todo:start -->
 | 專案 | 完成 | 進度 |
 | --- | :-: | :-: |
-| [get_train_ticket](https://github.com/Ga1ou/get_train_ticket) | 6 / 8 | 75% |
+| [get_train_ticket](https://github.com/Ga1ou/get_train_ticket) | 7 / 9 | 78% |
 | [hsr_ticket](https://github.com/Ga1ou/hsr_ticket) | 5 / 7 | 71% |
 | [slaude_pic](https://github.com/Ga1ou/slaude_pic) | 2 / 3 | 67% |
 | [帳號與安全](https://github.com/Ga1ou) | 3 / 4 | 75% |
-| [selenium_sports](https://github.com/Ga1ou/selenium_sports) | 3 / 6 | 50% |
+| [selenium_sports](https://github.com/Ga1ou/selenium_sports) | 3 / 5 | 60% |
 
 **get_train_ticket**
 
@@ -32,7 +32,8 @@ Hi, I'm Shaun from Taiwan. I build small tools in Python that take repetitive wo
 - [x] 自動測試
 - [x] wiki 使用說明
 - [ ] 用新視窗實際訂一次票，確認沒問題
-- [ ] 車種選單加上莒光、普悠瑪等
+- [x] 車種選單加上莒光、普悠瑪等
+- [ ] 新增的五個車種在台鐵網站實際查一次
 
 **hsr_ticket**
 
@@ -64,7 +65,6 @@ Hi, I'm Shaun from Taiwan. I build small tools in Python that take repetitive wo
 - [x] 自動測試
 - [ ] 在家裡的電腦安裝排程
 - [ ] 確認場地實際幾點開放預約
-- [ ] 把 repo 的英文描述換成中文
 <!-- todo:end -->
 
 </details>
