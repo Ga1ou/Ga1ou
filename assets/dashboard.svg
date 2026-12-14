@@ -3,7 +3,7 @@
 <desc id="d">Four figures, a bar chart of how complete each project is, a ring chart of what the repositories are built with, and a ring chart of finished and open to-do items. The same numbers are in the list below the picture.</desc>
 <rect x="0.5" y="0.5" width="999" height="619" rx="28" fill="#FCFCFB" stroke="#E9E6E0"/>
 <text x="40" y="58" font-family="Georgia, 'Noto Serif TC', 'Songti TC', 'PMingLiU', serif" font-size="28" font-weight="700" fill="#1F2A30" text-anchor="start">專案儀表板</text>
-<text x="960" y="56" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="14" font-weight="400" fill="#8A949B" text-anchor="end">更新 2026-12-10</text>
+<text x="960" y="56" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="14" font-weight="400" fill="#8A949B" text-anchor="end">更新 2026-12-14</text>
 <rect x="40" y="82" width="215" height="96" rx="14" fill="#F3F1EC"/>
 <text x="58" y="110" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="14" font-weight="400" fill="#5B6770" text-anchor="start">公開專案</text>
 <text x="58" y="150" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="32" font-weight="700" fill="#1F2A30" text-anchor="start">21</text>
