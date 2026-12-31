@@ -82,7 +82,7 @@ PROJECTS = [
 OWNER = "Ga1ou"
 LANGUAGES = ["Python", "Jupyter Notebook", "HTML"]   # each keeps its own colour; anything else is "其他"
 BUILT_WITH = [("Python", 12), ("Jupyter Notebook", 5), ("HTML", 3), ("其他", 3)]
-STATS = [("可下載的 exe", "4", "台鐵、高鐵 ×2、餐廳"), ("自動測試", "236", "台鐵、高鐵、羽球、餐廳、app")]
+STATS = [("可下載的 exe", "4", "台鐵、高鐵 ×2、餐廳"), ("自動測試", "239", "台鐵、高鐵、羽球、餐廳、app")]
 
 
 def built_with():
