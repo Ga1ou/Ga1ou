@@ -16,6 +16,10 @@ Tap a link to open it on your phone. Nothing to install.
   上傳 xlsx 出貨資料，畫出營收趨勢、客戶和產品排行。資料只在瀏覽器裡處理，不會上傳。
 - **[一鍵訂餐廳 · Book a restaurant](https://ga1ou.github.io/book_restaurant/)**<br>
   選好餐廳、人數、日期和時間，給你一張小抄和打開訂位頁的按鈕。只能打電話的店可以直接撥號。
+- **[台鐵訂票小幫手 · Taiwan Railway tickets](https://ga1ou.github.io/get_train_ticket/)**<br>
+  選好車站、星期和時段，算出現在訂得到的最晚一天，給你一張小抄和打開台鐵訂票頁的按鈕。
+- **[高鐵訂票小幫手 · High Speed Rail tickets](https://ga1ou.github.io/hsr_ticket/)**<br>
+  選好車站、日期、時間和張數，給你一張小抄和打開高鐵訂票頁的按鈕。
 
 ### 電腦上用的工具 · Desktop tools
 
@@ -23,9 +27,9 @@ Tap a link to open it on your phone. Nothing to install.
 These three run on a Windows PC. On a phone, the links show what they do, with screenshots.
 
 - **[台鐵訂票小幫手 · get_train_ticket](https://github.com/Ga1ou/get_train_ticket)**<br>
-  選好車站、星期和時間，自動找最新開賣的車次並開出訂票表單。
+  選好車站、星期和時間，自動找最新開賣的車次並開出訂票表單。手機版在上面的線上展示。
 - **[高鐵訂票小幫手 · hsr_ticket](https://github.com/Ga1ou/hsr_ticket)**<br>
-  選好班次就幫你開好訂票網頁，附一張可以一鍵複製資料的小抄。
+  選好班次就幫你開好訂票網頁，附一張可以一鍵複製資料的小抄。手機版在上面的線上展示。
 - **[訂餐廳小幫手 · book_restaurant](https://github.com/Ga1ou/book_restaurant)**<br>
   選好餐廳、人數、日期和時間就幫你開好訂位頁，附一張可以一鍵複製的小抄。只能打電話的店會給電話和要說的話。手機版在上面的線上展示。
 
@@ -43,8 +47,8 @@ These three run on a Windows PC. On a phone, the links show what they do, with s
 <!-- todo:start -->
 | 專案 | 完成 | 進度 |
 | --- | :-: | :-: |
-| [get_train_ticket](https://github.com/Ga1ou/get_train_ticket) | 7 / 9 | 78% |
-| [hsr_ticket](https://github.com/Ga1ou/hsr_ticket) | 5 / 7 | 71% |
+| [get_train_ticket](https://github.com/Ga1ou/get_train_ticket) | 8 / 11 | 73% |
+| [hsr_ticket](https://github.com/Ga1ou/hsr_ticket) | 6 / 9 | 67% |
 | [book_restaurant](https://github.com/Ga1ou/book_restaurant) | 5 / 8 | 62% |
 | [slaude_pic](https://github.com/Ga1ou/slaude_pic) | 2 / 3 | 67% |
 | [帳號與安全](https://github.com/Ga1ou) | 3 / 4 | 75% |
@@ -61,6 +65,8 @@ These three run on a Windows PC. On a phone, the links show what they do, with s
 - [ ] 用新視窗實際訂一次票，確認沒問題
 - [x] 車種選單加上莒光、普悠瑪等
 - [ ] 新增的五個車種在台鐵網站實際查一次
+- [x] 手機版網頁，打開網址就能用
+- [ ] 在真的手機上照小抄訂一次票
 
 **hsr_ticket**
 
@@ -69,6 +75,8 @@ These three run on a Windows PC. On a phone, the links show what they do, with s
 - [x] 推 tag 自動打包並發布 exe
 - [x] 自動測試
 - [x] 實際照小抄走過一次
+- [x] 手機版網頁，打開網址就能用
+- [ ] 在真的手機上照小抄訂一次票
 - [ ] 支援來回票和其他票種
 - [ ] 和 hsr_scheduler 二選一，只留一份
 
@@ -111,8 +119,8 @@ These three run on a Windows PC. On a phone, the links show what they do, with s
 
 | 專案 | 做什麼 | 技術 |
 | --- | --- | --- |
-| [get_train_ticket](https://github.com/Ga1ou/get_train_ticket) | 在台鐵網站找指定路線最新開賣的車次並開出訂票表單，有視窗介面和打包好的 exe | Python, Selenium, Tkinter, GitHub Actions |
-| [hsr_ticket](https://github.com/Ga1ou/hsr_ticket) | 高鐵訂票小幫手：選好班次就開好訂票網頁，附一張可一鍵複製資料的小抄，有打包好的 exe | Python, Tkinter, GitHub Actions |
+| [get_train_ticket](https://github.com/Ga1ou/get_train_ticket) | 在台鐵網站找指定路線最新開賣的車次並開出訂票表單，有視窗介面、打包好的 exe 和手機版網頁 | Python, Selenium, Tkinter, HTML, JavaScript, GitHub Actions |
+| [hsr_ticket](https://github.com/Ga1ou/hsr_ticket) | 高鐵訂票小幫手：選好班次就開好訂票網頁，附一張可一鍵複製資料的小抄，有打包好的 exe 和手機版網頁 | Python, Tkinter, HTML, JavaScript, GitHub Actions |
 | [book_restaurant](https://github.com/Ga1ou/book_restaurant) | 訂餐廳小幫手：收了 38 家店，選好餐廳、人數、日期就開好訂位頁並附小抄，最後送出自己按，有打包好的 exe 和手機版網頁 | Python, Tkinter, HTML, JavaScript, GitHub Actions |
 | [patagonia](https://github.com/Ga1ou/patagonia) | 蒐集台灣公司季度財報、管理 EPS 預估的桌面程式 | Python, SQLite |
 | [evaluation_stock](https://github.com/Ga1ou/evaluation_stock) | 可以裝在手機上的股票估值網頁 App | HTML, JavaScript, PWA |

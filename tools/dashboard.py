@@ -29,6 +29,8 @@ PROJECTS = [
         ("用新視窗實際訂一次票，確認沒問題", False),
         ("車種選單加上莒光、普悠瑪等", True),
         ("新增的五個車種在台鐵網站實際查一次", False),
+        ("手機版網頁，打開網址就能用", True),
+        ("在真的手機上照小抄訂一次票", False),
     ]),
     ("hsr_ticket", "https://github.com/Ga1ou/hsr_ticket", [
         ("用視窗選班次、填訂票人", True),
@@ -36,6 +38,8 @@ PROJECTS = [
         ("推 tag 自動打包並發布 exe", True),
         ("自動測試", True),
         ("實際照小抄走過一次", True),
+        ("手機版網頁，打開網址就能用", True),
+        ("在真的手機上照小抄訂一次票", False),
         ("支援來回票和其他票種", False),
         ("和 hsr_scheduler 二選一，只留一份", False),
     ]),
@@ -72,7 +76,7 @@ PROJECTS = [
 OWNER = "Ga1ou"
 LANGUAGES = ["Python", "Jupyter Notebook", "HTML"]   # each keeps its own colour; anything else is "其他"
 BUILT_WITH = [("Python", 11), ("Jupyter Notebook", 5), ("HTML", 3), ("其他", 3)]
-STATS = [("可下載的 exe", "4", "台鐵、高鐵 ×2、餐廳"), ("自動測試", "155", "台鐵、高鐵、羽球、餐廳")]
+STATS = [("可下載的 exe", "4", "台鐵、高鐵 ×2、餐廳"), ("自動測試", "197", "台鐵、高鐵、羽球、餐廳")]
 
 
 def built_with():
