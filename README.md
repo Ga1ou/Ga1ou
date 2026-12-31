@@ -17,13 +17,15 @@ Tap a link to open it on your phone. Nothing to install.
 
 ### 電腦上用的工具 · Desktop tools
 
-這兩個要在 Windows 電腦上執行。手機點開可以看介紹和截圖。<br>
-These two run on a Windows PC. On a phone, the links show what they do, with screenshots.
+這三個要在 Windows 電腦上執行。手機點開可以看介紹和截圖。<br>
+These three run on a Windows PC. On a phone, the links show what they do, with screenshots.
 
 - **[台鐵訂票小幫手 · get_train_ticket](https://github.com/Ga1ou/get_train_ticket)**<br>
   選好車站、星期和時間，自動找最新開賣的車次並開出訂票表單。
 - **[高鐵訂票小幫手 · hsr_ticket](https://github.com/Ga1ou/hsr_ticket)**<br>
   選好班次就幫你開好訂票網頁，附一張可以一鍵複製資料的小抄。
+- **[訂餐廳小幫手 · book_restaurant](https://github.com/Ga1ou/book_restaurant)**<br>
+  選好餐廳、人數、日期和時間就幫你開好訂位頁，附一張可以一鍵複製的小抄。只能打電話的店會給電話和要說的話。
 
 ## 進度 · Dashboard
 
@@ -41,6 +43,7 @@ These two run on a Windows PC. On a phone, the links show what they do, with scr
 | --- | :-: | :-: |
 | [get_train_ticket](https://github.com/Ga1ou/get_train_ticket) | 7 / 9 | 78% |
 | [hsr_ticket](https://github.com/Ga1ou/hsr_ticket) | 5 / 7 | 71% |
+| [book_restaurant](https://github.com/Ga1ou/book_restaurant) | 4 / 6 | 67% |
 | [slaude_pic](https://github.com/Ga1ou/slaude_pic) | 2 / 3 | 67% |
 | [帳號與安全](https://github.com/Ga1ou) | 3 / 4 | 75% |
 | [selenium_sports](https://github.com/Ga1ou/selenium_sports) | 3 / 5 | 60% |
@@ -66,6 +69,15 @@ These two run on a Windows PC. On a phone, the links show what they do, with scr
 - [x] 實際照小抄走過一次
 - [ ] 支援來回票和其他票種
 - [ ] 和 hsr_scheduler 二選一，只留一份
+
+**book_restaurant**
+
+- [x] 用視窗選餐廳、人數、日期、時間
+- [x] 訂位小抄，一鍵複製，可以按上一步重選
+- [x] 推 tag 自動打包並發布 exe
+- [x] 自動測試
+- [ ] 38 家店的訂位連結全部實際點開確認
+- [ ] 實際照小抄訂一次位
 
 **slaude_pic**
 
@@ -97,6 +109,7 @@ These two run on a Windows PC. On a phone, the links show what they do, with scr
 | --- | --- | --- |
 | [get_train_ticket](https://github.com/Ga1ou/get_train_ticket) | 在台鐵網站找指定路線最新開賣的車次並開出訂票表單，有視窗介面和打包好的 exe | Python, Selenium, Tkinter, GitHub Actions |
 | [hsr_ticket](https://github.com/Ga1ou/hsr_ticket) | 高鐵訂票小幫手：選好班次就開好訂票網頁，附一張可一鍵複製資料的小抄，有打包好的 exe | Python, Tkinter, GitHub Actions |
+| [book_restaurant](https://github.com/Ga1ou/book_restaurant) | 訂餐廳小幫手：收了 38 家店，選好餐廳、人數、日期就開好訂位頁並附小抄，最後送出自己按，有打包好的 exe | Python, Tkinter, GitHub Actions |
 | [patagonia](https://github.com/Ga1ou/patagonia) | 蒐集台灣公司季度財報、管理 EPS 預估的桌面程式 | Python, SQLite |
 | [evaluation_stock](https://github.com/Ga1ou/evaluation_stock) | 可以裝在手機上的股票估值網頁 App | HTML, JavaScript, PWA |
 | [Data-Engineering-Project](https://github.com/Ga1ou/Data-Engineering-Project) | 把全球前十大銀行市值抓下來、換算幣別、存進資料庫的 ETL 流程 | Python |

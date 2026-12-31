@@ -39,6 +39,14 @@ PROJECTS = [
         ("支援來回票和其他票種", False),
         ("和 hsr_scheduler 二選一，只留一份", False),
     ]),
+    ("book_restaurant", "https://github.com/Ga1ou/book_restaurant", [
+        ("用視窗選餐廳、人數、日期、時間", True),
+        ("訂位小抄，一鍵複製，可以按上一步重選", True),
+        ("推 tag 自動打包並發布 exe", True),
+        ("自動測試", True),
+        ("38 家店的訂位連結全部實際點開確認", False),
+        ("實際照小抄訂一次位", False),
+    ]),
     ("slaude_pic", "https://github.com/Ga1ou/slaude_pic", [
         ("14 張不同畫風的插圖", True),
         ("展示用的說明頁", True),
@@ -61,8 +69,8 @@ PROJECTS = [
 # How the public repositories are built. These numbers are only used when GitHub cannot be reached.
 OWNER = "Ga1ou"
 LANGUAGES = ["Python", "Jupyter Notebook", "HTML"]   # each keeps its own colour; anything else is "其他"
-BUILT_WITH = [("Python", 9), ("Jupyter Notebook", 5), ("HTML", 3), ("其他", 3)]
-STATS = [("可下載的 exe", "3", "台鐵、高鐵 ×2"), ("自動測試", "97", "台鐵、高鐵、羽球")]
+BUILT_WITH = [("Python", 10), ("Jupyter Notebook", 5), ("HTML", 3), ("其他", 3)]
+STATS = [("可下載的 exe", "4", "台鐵、高鐵 ×2、餐廳"), ("自動測試", "134", "台鐵、高鐵、羽球、餐廳")]
 
 
 def built_with():
@@ -138,8 +146,9 @@ def draw(languages, colours):
     # bars: one hue, because every bar measures the same thing
     parts.append(text(40, 226, "各專案完成度", 17, INK, 700))
     parts.append(text(40, 246, "已完成的項目 ÷ 全部項目", 13, INK3))
+    step = min(64, 280 // max(len(PROJECTS) - 1, 1))   # more projects sit closer, so the last bar stays inside the frame
     for i, (name, _, items) in enumerate(PROJECTS):
-        y = 274 + i * 64
+        y = 274 + i * step
         finished = sum(1 for _, ok in items if ok)
         share = finished / len(items)
         parts.append(text(40, y, name, 15, INK, 600))
