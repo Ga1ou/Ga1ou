@@ -53,6 +53,12 @@ PROJECTS = [
         ("Open all 38 restaurant booking links to check them", False),
         ("Book a real table by following the cheat sheet", False),
     ]),
+    ("booking_toolbox", "https://github.com/Ga1ou/-booking_toolbox", [
+        ("iPhone app whose home screen lists the three tools", True),
+        ("Build on a cloud Mac and test on an iPhone simulator automatically", True),
+        ("Install it on a real iPhone with Xcode on a Mac", False),
+        ("Try copying, calling and opening the booking pages on a real iPhone", False),
+    ]),
     ("slaude_pic", "https://github.com/Ga1ou/slaude_pic", [
         ("14 illustrations in different styles", True),
         ("Showcase page", True),
@@ -75,8 +81,8 @@ PROJECTS = [
 # How the public repositories are built. These numbers are only used when GitHub cannot be reached.
 OWNER = "Ga1ou"
 LANGUAGES = ["Python", "Jupyter Notebook", "HTML"]   # each keeps its own colour; anything else is "其他"
-BUILT_WITH = [("Python", 11), ("Jupyter Notebook", 5), ("HTML", 3), ("其他", 3)]
-STATS = [("可下載的 exe", "4", "台鐵、高鐵 ×2、餐廳"), ("自動測試", "197", "台鐵、高鐵、羽球、餐廳")]
+BUILT_WITH = [("Python", 12), ("Jupyter Notebook", 5), ("HTML", 3), ("其他", 3)]
+STATS = [("可下載的 exe", "4", "台鐵、高鐵 ×2、餐廳"), ("自動測試", "236", "台鐵、高鐵、羽球、餐廳、app")]
 
 
 def built_with():
