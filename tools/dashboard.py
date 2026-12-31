@@ -20,56 +20,56 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 # ---- The data. True means done. --------------------------------------------------
 PROJECTS = [
     ("get_train_ticket", "https://github.com/Ga1ou/get_train_ticket", [
-        ("自動填好台鐵的查詢與訂票表單", True),
-        ("用視窗選車站、星期、時間", True),
-        ("在視窗裡填身分證字號", True),
-        ("推 tag 自動打包並發布 exe", True),
-        ("自動測試", True),
-        ("wiki 使用說明", True),
-        ("用新視窗實際訂一次票，確認沒問題", False),
-        ("車種選單加上莒光、普悠瑪等", True),
-        ("新增的五個車種在台鐵網站實際查一次", False),
-        ("手機版網頁，打開網址就能用", True),
-        ("在真的手機上照小抄訂一次票", False),
+        ("Fill in the Taiwan Railway search and booking forms automatically", True),
+        ("Pick the station, weekday and time in a window", True),
+        ("Enter the ID number in the window", True),
+        ("Build and publish the exe automatically when a tag is pushed", True),
+        ("Automated tests", True),
+        ("User guide on the wiki", True),
+        ("Book a real ticket with the new window to confirm it works", False),
+        ("Add Chu-Kuang, Puyuma and other train types to the menu", True),
+        ("Search the five new train types on the real Taiwan Railway site", False),
+        ("Phone page that works from a link", True),
+        ("Book a ticket on a real phone by following the cheat sheet", False),
     ]),
     ("hsr_ticket", "https://github.com/Ga1ou/hsr_ticket", [
-        ("用視窗選班次、填訂票人", True),
-        ("訂票小抄，一鍵複製資料", True),
-        ("推 tag 自動打包並發布 exe", True),
-        ("自動測試", True),
-        ("實際照小抄走過一次", True),
-        ("手機版網頁，打開網址就能用", True),
-        ("在真的手機上照小抄訂一次票", False),
-        ("支援來回票和其他票種", False),
-        ("和 hsr_scheduler 二選一，只留一份", False),
+        ("Pick the train and enter the passenger in a window", True),
+        ("Booking cheat sheet with one-click copy", True),
+        ("Build and publish the exe automatically when a tag is pushed", True),
+        ("Automated tests", True),
+        ("Go through a real booking with the cheat sheet", True),
+        ("Phone page that works from a link", True),
+        ("Book a ticket on a real phone by following the cheat sheet", False),
+        ("Support return tickets and other ticket types", False),
+        ("Choose between this and hsr_scheduler, and keep only one", False),
     ]),
     ("book_restaurant", "https://github.com/Ga1ou/book_restaurant", [
-        ("用視窗選餐廳、人數、日期、時間", True),
-        ("訂位小抄，一鍵複製，可以按上一步重選", True),
-        ("推 tag 自動打包並發布 exe", True),
-        ("自動測試", True),
-        ("手機版網頁，打開網址就能用", True),
-        ("在真的手機上試撥號、LINE、加到主畫面", False),
-        ("38 家店的訂位連結全部實際點開確認", False),
-        ("實際照小抄訂一次位", False),
+        ("Pick the restaurant, party size, date and time in a window", True),
+        ("Booking cheat sheet with one-click copy and a back button", True),
+        ("Build and publish the exe automatically when a tag is pushed", True),
+        ("Automated tests", True),
+        ("Phone page that works from a link", True),
+        ("Try calling, LINE and adding to the home screen on a real phone", False),
+        ("Open all 38 restaurant booking links to check them", False),
+        ("Book a real table by following the cheat sheet", False),
     ]),
     ("slaude_pic", "https://github.com/Ga1ou/slaude_pic", [
-        ("14 張不同畫風的插圖", True),
-        ("展示用的說明頁", True),
-        ("挑出最喜歡的幾種畫風", False),
+        ("14 illustrations in different styles", True),
+        ("Showcase page", True),
+        ("Pick the favourite styles", False),
     ]),
-    ("帳號與安全", "https://github.com/Ga1ou", [
-        ("GitHub 開啟兩步驟驗證", True),
-        ("公開的訂票工具都開啟安全掃描與分支保護", True),
-        ("清掉舊紀錄裡的手機號碼", True),
-        ("替其餘公開 repo 也開啟安全掃描", False),
+    ("Account and security", "https://github.com/Ga1ou", [
+        ("Turn on two-factor authentication on GitHub", True),
+        ("Turn on security scanning and branch protection for the public booking tools", True),
+        ("Remove phone numbers from old history", True),
+        ("Turn on security scanning for the other public repos", False),
     ]),
     ("selenium_sports", "https://github.com/Ga1ou/selenium_sports", [
-        ("時間到了自動開好羽球場預約頁", True),
-        ("排程腳本，可以指定星期幾和時間", True),
-        ("自動測試", True),
-        ("在家裡的電腦安裝排程", False),
-        ("確認場地實際幾點開放預約", False),
+        ("Open the badminton court booking page automatically at the set time", True),
+        ("Scheduling script with a chosen weekday and time", True),
+        ("Automated tests", True),
+        ("Install the schedule on the home computer", False),
+        ("Confirm what time court booking actually opens", False),
     ]),
 ]
 # How the public repositories are built. These numbers are only used when GitHub cannot be reached.
@@ -199,7 +199,7 @@ def build():
             file.write(draw(languages, colours))
 
     # the same numbers as text, for the README
-    lines = ["| 專案 | 完成 | 進度 |", "| --- | :-: | :-: |"]
+    lines = ["| Project | Done | Progress |", "| --- | :-: | :-: |"]
     for name, link, items in PROJECTS:
         finished = sum(1 for _, ok in items if ok)
         lines.append("| [%s](%s) | %d / %d | %d%% |" % (name, link, finished, len(items), round(100 * finished / len(items))))
