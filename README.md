@@ -6,6 +6,8 @@ Hi, I'm Shaun from Taiwan, and I like stinky tofu. I build small tools in Python
 
 Tap a link to open it on your phone. Nothing to install.
 
+- **[Salt Bay](https://ga1ou.github.io/gta/)**<br>
+  A 3D open-world driving game. Borrow a car, run deliveries, drift, and shake off the police. Works on phones and computers.
 - **[Stock Evaluation](https://ga1ou.github.io/evaluation_stock/)**<br>
   Type any name to get in. Pick a company to see its valuation and news. There is also a mini game, and you can add the app to your home screen.
 - **[A question](https://ga1ou.github.io/clickme/)**<br>
