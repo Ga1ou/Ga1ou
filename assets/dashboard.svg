@@ -6,7 +6,7 @@
 <text x="960" y="56" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="14" font-weight="400" fill="#8A949B" text-anchor="end">更新 2026-12-31</text>
 <rect x="40" y="82" width="215" height="96" rx="14" fill="#F3F1EC"/>
 <text x="58" y="110" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="14" font-weight="400" fill="#5B6770" text-anchor="start">公開專案</text>
-<text x="58" y="150" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="32" font-weight="700" fill="#1F2A30" text-anchor="start">22</text>
+<text x="58" y="150" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="32" font-weight="700" fill="#1F2A30" text-anchor="start">24</text>
 <text x="237" y="164" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="12" font-weight="400" fill="#8A949B" text-anchor="end">個 repo</text>
 <rect x="275" y="82" width="215" height="96" rx="14" fill="#F3F1EC"/>
 <text x="293" y="110" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="14" font-weight="400" fill="#5B6770" text-anchor="start">可下載的 exe</text>
@@ -42,7 +42,7 @@
 <rect x="40" y="454" width="440" height="14" rx="7" fill="#E9E6E0"/>
 <rect x="40" y="454" width="293.3" height="14" rx="7" fill="#3A78B0"/>
 <text x="540" y="467" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="16" font-weight="700" fill="#1F2A30" text-anchor="end">67%</text>
-<text x="40" y="498" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="15" font-weight="600" fill="#1F2A30" text-anchor="start">帳號與安全</text>
+<text x="40" y="498" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="15" font-weight="600" fill="#1F2A30" text-anchor="start">Account and security</text>
 <text x="480" y="498" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="13" font-weight="400" fill="#8A949B" text-anchor="end">3 / 4 項</text>
 <rect x="40" y="510" width="440" height="14" rx="7" fill="#E9E6E0"/>
 <rect x="40" y="510" width="330.0" height="14" rx="7" fill="#3A78B0"/>
@@ -54,9 +54,9 @@
 <text x="540" y="579" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="16" font-weight="700" fill="#1F2A30" text-anchor="end">60%</text>
 <line x1="580" y1="206" x2="580" y2="580" stroke="#E9E6E0"/>
 <text x="610" y="226" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="17" font-weight="700" fill="#1F2A30" text-anchor="start">專案用什麼做的</text>
-<text x="610" y="246" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="13" font-weight="400" fill="#8A949B" text-anchor="start">22 個公開 repo</text>
-<circle cx="690" cy="330" r="54" fill="none" stroke="#3A78B0" stroke-width="24" stroke-dasharray="167.65 171.65" stroke-dashoffset="-0.00" transform="rotate(-90 690 330)"/><circle cx="690" cy="330" r="54" fill="none" stroke="#D2693F" stroke-width="24" stroke-dasharray="75.11 264.18" stroke-dashoffset="-169.65" transform="rotate(-90 690 330)"/><circle cx="690" cy="330" r="54" fill="none" stroke="#2E9E83" stroke-width="24" stroke-dasharray="44.27 295.02" stroke-dashoffset="-246.76" transform="rotate(-90 690 330)"/><circle cx="690" cy="330" r="54" fill="none" stroke="#B8860B" stroke-width="24" stroke-dasharray="44.27 295.02" stroke-dashoffset="-293.02" transform="rotate(-90 690 330)"/>
-<text x="690" y="327" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="26" font-weight="700" fill="#1F2A30" text-anchor="middle">22</text>
+<text x="610" y="246" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="13" font-weight="400" fill="#8A949B" text-anchor="start">24 個公開 repo</text>
+<circle cx="690" cy="330" r="54" fill="none" stroke="#3A78B0" stroke-width="24" stroke-dasharray="153.51 185.78" stroke-dashoffset="-0.00" transform="rotate(-90 690 330)"/><circle cx="690" cy="330" r="54" fill="none" stroke="#D2693F" stroke-width="24" stroke-dasharray="68.69 270.61" stroke-dashoffset="-155.51" transform="rotate(-90 690 330)"/><circle cx="690" cy="330" r="54" fill="none" stroke="#2E9E83" stroke-width="24" stroke-dasharray="54.55 284.74" stroke-dashoffset="-226.19" transform="rotate(-90 690 330)"/><circle cx="690" cy="330" r="54" fill="none" stroke="#B8860B" stroke-width="24" stroke-dasharray="54.55 284.74" stroke-dashoffset="-282.74" transform="rotate(-90 690 330)"/>
+<text x="690" y="327" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="26" font-weight="700" fill="#1F2A30" text-anchor="middle">24</text>
 <text x="690" y="346" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="12" font-weight="400" fill="#8A949B" text-anchor="middle">個</text>
 <rect x="786" y="279" width="12" height="12" rx="3" fill="#3A78B0"/>
 <text x="806" y="290" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="14" font-weight="400" fill="#5B6770" text-anchor="start">Python</text>
@@ -66,10 +66,10 @@
 <text x="960" y="318" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="14" font-weight="600" fill="#1F2A30" text-anchor="end">5 個</text>
 <rect x="786" y="335" width="12" height="12" rx="3" fill="#2E9E83"/>
 <text x="806" y="346" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="14" font-weight="400" fill="#5B6770" text-anchor="start">HTML</text>
-<text x="960" y="346" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="14" font-weight="600" fill="#1F2A30" text-anchor="end">3 個</text>
+<text x="960" y="346" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="14" font-weight="600" fill="#1F2A30" text-anchor="end">4 個</text>
 <rect x="786" y="363" width="12" height="12" rx="3" fill="#B8860B"/>
 <text x="806" y="374" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="14" font-weight="400" fill="#5B6770" text-anchor="start">其他</text>
-<text x="960" y="374" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="14" font-weight="600" fill="#1F2A30" text-anchor="end">3 個</text>
+<text x="960" y="374" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="14" font-weight="600" fill="#1F2A30" text-anchor="end">4 個</text>
 <text x="610" y="440" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="17" font-weight="700" fill="#1F2A30" text-anchor="start">待辦事項</text>
 <text x="610" y="460" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="13" font-weight="400" fill="#8A949B" text-anchor="start">全部 40 項</text>
 <circle cx="690" cy="526" r="44" fill="none" stroke="#2E9E83" stroke-width="20" stroke-dasharray="184.61 91.85" stroke-dashoffset="-0.00" transform="rotate(-90 690 526)"/><circle cx="690" cy="526" r="44" fill="none" stroke="#E9E6E0" stroke-width="20" stroke-dasharray="87.85 188.61" stroke-dashoffset="-186.61" transform="rotate(-90 690 526)"/>
