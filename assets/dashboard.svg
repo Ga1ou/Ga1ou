@@ -14,12 +14,12 @@
 <text x="472" y="164" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="12" font-weight="400" fill="#8A949B" text-anchor="end">台鐵、高鐵 ×2、餐廳</text>
 <rect x="510" y="82" width="215" height="96" rx="14" fill="#F3F1EC"/>
 <text x="528" y="110" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="14" font-weight="400" fill="#5B6770" text-anchor="start">自動測試</text>
-<text x="528" y="150" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="32" font-weight="700" fill="#1F2A30" text-anchor="start">134</text>
+<text x="528" y="150" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="32" font-weight="700" fill="#1F2A30" text-anchor="start">155</text>
 <text x="707" y="164" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="12" font-weight="400" fill="#8A949B" text-anchor="end">台鐵、高鐵、羽球、餐廳</text>
 <rect x="745" y="82" width="215" height="96" rx="14" fill="#F3F1EC"/>
 <text x="763" y="110" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="14" font-weight="400" fill="#5B6770" text-anchor="start">待辦完成</text>
-<text x="763" y="150" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="32" font-weight="700" fill="#1F2A30" text-anchor="start">24 / 34</text>
-<text x="942" y="164" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="12" font-weight="400" fill="#8A949B" text-anchor="end">完成 71%</text>
+<text x="763" y="150" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="32" font-weight="700" fill="#1F2A30" text-anchor="start">25 / 36</text>
+<text x="942" y="164" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="12" font-weight="400" fill="#8A949B" text-anchor="end">完成 69%</text>
 <text x="40" y="226" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="17" font-weight="700" fill="#1F2A30" text-anchor="start">各專案完成度</text>
 <text x="40" y="246" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="13" font-weight="400" fill="#8A949B" text-anchor="start">已完成的項目 ÷ 全部項目</text>
 <text x="40" y="274" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="15" font-weight="600" fill="#1F2A30" text-anchor="start">get_train_ticket</text>
@@ -33,10 +33,10 @@
 <rect x="40" y="342" width="314.3" height="14" rx="7" fill="#3A78B0"/>
 <text x="540" y="355" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="16" font-weight="700" fill="#1F2A30" text-anchor="end">71%</text>
 <text x="40" y="386" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="15" font-weight="600" fill="#1F2A30" text-anchor="start">book_restaurant</text>
-<text x="480" y="386" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="13" font-weight="400" fill="#8A949B" text-anchor="end">4 / 6 項</text>
+<text x="480" y="386" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="13" font-weight="400" fill="#8A949B" text-anchor="end">5 / 8 項</text>
 <rect x="40" y="398" width="440" height="14" rx="7" fill="#E9E6E0"/>
-<rect x="40" y="398" width="293.3" height="14" rx="7" fill="#3A78B0"/>
-<text x="540" y="411" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="16" font-weight="700" fill="#1F2A30" text-anchor="end">67%</text>
+<rect x="40" y="398" width="275.0" height="14" rx="7" fill="#3A78B0"/>
+<text x="540" y="411" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="16" font-weight="700" fill="#1F2A30" text-anchor="end">62%</text>
 <text x="40" y="442" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="15" font-weight="600" fill="#1F2A30" text-anchor="start">slaude_pic</text>
 <text x="480" y="442" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="13" font-weight="400" fill="#8A949B" text-anchor="end">2 / 3 項</text>
 <rect x="40" y="454" width="440" height="14" rx="7" fill="#E9E6E0"/>
@@ -71,13 +71,13 @@
 <text x="806" y="374" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="14" font-weight="400" fill="#5B6770" text-anchor="start">其他</text>
 <text x="960" y="374" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="14" font-weight="600" fill="#1F2A30" text-anchor="end">3 個</text>
 <text x="610" y="440" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="17" font-weight="700" fill="#1F2A30" text-anchor="start">待辦事項</text>
-<text x="610" y="460" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="13" font-weight="400" fill="#8A949B" text-anchor="start">全部 34 項</text>
-<circle cx="690" cy="526" r="44" fill="none" stroke="#2E9E83" stroke-width="20" stroke-dasharray="193.15 83.31" stroke-dashoffset="-0.00" transform="rotate(-90 690 526)"/><circle cx="690" cy="526" r="44" fill="none" stroke="#E9E6E0" stroke-width="20" stroke-dasharray="79.31 197.15" stroke-dashoffset="-195.15" transform="rotate(-90 690 526)"/>
-<text x="690" y="532" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="20" font-weight="700" fill="#1F2A30" text-anchor="middle">71%</text>
+<text x="610" y="460" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="13" font-weight="400" fill="#8A949B" text-anchor="start">全部 36 項</text>
+<circle cx="690" cy="526" r="44" fill="none" stroke="#2E9E83" stroke-width="20" stroke-dasharray="189.99 86.47" stroke-dashoffset="-0.00" transform="rotate(-90 690 526)"/><circle cx="690" cy="526" r="44" fill="none" stroke="#E9E6E0" stroke-width="20" stroke-dasharray="82.47 193.99" stroke-dashoffset="-191.99" transform="rotate(-90 690 526)"/>
+<text x="690" y="532" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="20" font-weight="700" fill="#1F2A30" text-anchor="middle">69%</text>
 <rect x="786" y="505" width="12" height="12" rx="3" fill="#2E9E83"/>
 <text x="806" y="516" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="14" font-weight="400" fill="#5B6770" text-anchor="start">已完成</text>
-<text x="960" y="516" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="14" font-weight="600" fill="#1F2A30" text-anchor="end">24 項</text>
+<text x="960" y="516" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="14" font-weight="600" fill="#1F2A30" text-anchor="end">25 項</text>
 <rect x="786" y="533" width="12" height="12" rx="3" fill="#C9C5BD"/>
 <text x="806" y="544" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="14" font-weight="400" fill="#5B6770" text-anchor="start">還沒做</text>
-<text x="960" y="544" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="14" font-weight="600" fill="#1F2A30" text-anchor="end">10 項</text>
+<text x="960" y="544" font-family="'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="14" font-weight="600" fill="#1F2A30" text-anchor="end">11 項</text>
 </svg>

@@ -44,6 +44,8 @@ PROJECTS = [
         ("訂位小抄，一鍵複製，可以按上一步重選", True),
         ("推 tag 自動打包並發布 exe", True),
         ("自動測試", True),
+        ("手機版網頁，打開網址就能用", True),
+        ("在真的手機上試撥號、LINE、加到主畫面", False),
         ("38 家店的訂位連結全部實際點開確認", False),
         ("實際照小抄訂一次位", False),
     ]),
@@ -69,8 +71,8 @@ PROJECTS = [
 # How the public repositories are built. These numbers are only used when GitHub cannot be reached.
 OWNER = "Ga1ou"
 LANGUAGES = ["Python", "Jupyter Notebook", "HTML"]   # each keeps its own colour; anything else is "其他"
-BUILT_WITH = [("Python", 10), ("Jupyter Notebook", 5), ("HTML", 3), ("其他", 3)]
-STATS = [("可下載的 exe", "4", "台鐵、高鐵 ×2、餐廳"), ("自動測試", "134", "台鐵、高鐵、羽球、餐廳")]
+BUILT_WITH = [("Python", 11), ("Jupyter Notebook", 5), ("HTML", 3), ("其他", 3)]
+STATS = [("可下載的 exe", "4", "台鐵、高鐵 ×2、餐廳"), ("自動測試", "155", "台鐵、高鐵、羽球、餐廳")]
 
 
 def built_with():
