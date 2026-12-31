@@ -15,6 +15,16 @@ Tap a link to open it on your phone. Nothing to install.
 - **[銷售分析儀表板 · Sales Dashboard](https://ga1ou.github.io/sales_dashboard/)**<br>
   上傳 xlsx 出貨資料，畫出營收趨勢、客戶和產品排行。資料只在瀏覽器裡處理，不會上傳。
 
+### 電腦上用的工具 · Desktop tools
+
+這兩個要在 Windows 電腦上執行。手機點開可以看介紹和截圖。<br>
+These two run on a Windows PC. On a phone, the links show what they do, with screenshots.
+
+- **[台鐵訂票小幫手 · get_train_ticket](https://github.com/Ga1ou/get_train_ticket)**<br>
+  選好車站、星期和時間，自動找最新開賣的車次並開出訂票表單。
+- **[高鐵訂票小幫手 · hsr_ticket](https://github.com/Ga1ou/hsr_ticket)**<br>
+  選好班次就幫你開好訂票網頁，附一張可以一鍵複製資料的小抄。
+
 ## 進度 · Dashboard
 
 <picture>
