@@ -3,6 +3,18 @@
 嗨，我是 Shaun，來自台灣，喜歡臭豆腐。<br>
 Hi, I'm Shaun from Taiwan. I build small tools in Python that take repetitive work off people's hands.
 
+## 線上展示 · Live Demo
+
+手機點開就能用，不用安裝。<br>
+Tap a link to open it on your phone. Nothing to install.
+
+- **[股票估值 App · Stock Evaluation](https://ga1ou.github.io/evaluation_stock/)**<br>
+  隨便輸入一個名字就能進去。選公司看估值和新聞，還有一個小遊戲，可以加到手機主畫面。
+- **[A question](https://ga1ou.github.io/clickme/)**<br>
+  一張約會邀請，No 按鈕會自己躲開。
+- **[銷售分析儀表板 · Sales Dashboard](https://ga1ou.github.io/sales_dashboard/)**<br>
+  上傳 xlsx 出貨資料，畫出營收趨勢、客戶和產品排行。資料只在瀏覽器裡處理，不會上傳。
+
 ## 進度 · Dashboard
 
 <picture>
